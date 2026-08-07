@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard de Escrituras</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ===========================
+HEADER
+=========================== -->
+
+<header>
+
+    <div class="logo-area">
+
+        <h1>Dashboard de Escrituras</h1>
+
+        <p>Relatório Geral • Junho de 2026</p>
+
+    </div>
+
+    <div class="status">
+
+        <span>Período</span>
+
+        <strong>Junho / 2026</strong>
+
+    </div>
+
+</header>
+
+
+<!-- ===========================
+CARDS
+=========================== -->
+
+<section class="cards">
+
+    <div class="card azul">
+
+        <small>Total de Escrituras</small>
+
+        <h2>48</h2>
+
+        <p>Registros realizados</p>
+
+    </div>
+
+    <div class="card verde">
+
+        <small>1º Ofício</small>
+
+        <h2>15</h2>
+
+        <p>Escrituras</p>
+
+    </div>
+
+    <div class="card laranja">
+
+        <small>2º Ofício</small>
+
+        <h2>5</h2>
+
+        <p>Escrituras</p>
+
+    </div>
+
+    <div class="card vermelho">
+
+        <small>3º Ofício</small>
+
+        <h2>24</h2>
+
+        <p>Escrituras</p>
+
+    </div>
+
+    <div class="card roxo">
+
+        <small>Diversos</small>
+
+        <h2>4</h2>
+
+        <p>Escrituras</p>
+
+    </div>
+
+</section>
+
+
+<!-- ===========================
+GRÁFICOS
+=========================== -->
+
+<section class="dashboard">
+
+    <div class="grafico-card grande">
+
+        <div class="titulo">
+
+            <div>
+
+                <h2>Escrituras por Cartório</h2>
+
+                <span>Quantidade registrada em Junho de 2026</span>
+
+            </div>
+
+        </div>
+
+        <div class="grafico">
+
+            <canvas id="graficoCartorio"></canvas>
+
+        </div>
+
+    </div>
+
+
+    <div class="grafico-card pequeno">
+
+        <div class="titulo">
+
+            <h2>Participação</h2>
+
+        </div>
+
+        <div class="grafico-pizza">
+
+            <canvas id="graficoPizza"></canvas>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===========================
+RESUMO
+=========================== -->
+
+<section class="resumo">
+
+    <div class="info">
+
+        <h3>Total Geral</h3>
+
+        <strong>48 Escrituras</strong>
+
+    </div>
+
+    <div class="info">
+
+        <h3>Maior Volume</h3>
+
+        <strong>3º Ofício</strong>
+
+    </div>
+
+    <div class="info">
+
+        <h3>Média</h3>
+
+        <strong>12 por Cartório</strong>
+
+    </div>
+
+    <div class="info">
+
+        <h3>Cartórios</h3>
+
+        <strong>4</strong>
+
+    </div>
+
+</section>
+
+
+<!-- ===========================
+TABELA
+=========================== -->
+
+<section class="tabela-card">
+
+    <div class="titulo">
+
+        <div>
+
+            <h2>Escrituras Registradas</h2>
+
+            <span>Pesquisa em tempo real</span>
+
+        </div>
+
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar protocolo, nome ou cartório..."
+        >
+
+    </div>
+
+    <div class="table-responsive">
+
+        <table id="tabelaEscrituras">
+
+            <thead>
+
+                <tr>
+
+                    <th>Cartório</th>
+
+                    <th>Nº Prot.</th>
+
+                    <th>Data</th>
+
+                    <th>Apresentante</th>
+
+                    <th>Adquirente</th>
+
+                    <th>Transmitente</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+                <!-- ===========================
+1º OFÍCIO
+=========================== -->
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203059</td>
+    <td>05/06/2026</td>
+    <td>ANA LUISA PEREIRA FRANCO</td>
+    <td>ANA LUISA PEREIRA FRANCO</td>
+    <td>JOSÉ FRANCISCO DA SILVA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203083</td>
+    <td>08/06/2026</td>
+    <td>PAULO EDUARDO GALDINO DIAS</td>
+    <td>PAULO EDUARDO GALDINO DIAS</td>
+    <td>VALDIVINO GONÇALVES DE ANDRADE</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203094</td>
+    <td>09/06/2026</td>
+    <td>LUCAS DE SENA METAL</td>
+    <td>LUCAS DE SENA METAL</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203119</td>
+    <td>09/06/2026</td>
+    <td>SIRLENE APARECIDA DA SILVA</td>
+    <td>SIRLENE APARECIDA DA SILVA</td>
+    <td>HENRIQUE PEREIRA DA SILVA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203120</td>
+    <td>29/12/2025</td>
+    <td>ANDERSON RODRIGUES DA SILVA</td>
+    <td>ANDERSON RODRIGUES DA SILVA</td>
+    <td>ANDERSON RODRIGUES DA SILVA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203127</td>
+    <td>29/12/2025</td>
+    <td>VALDIR BATISTA DA COSTA</td>
+    <td>VALDIR BATISTA DA COSTA</td>
+    <td>MUNICÍPIO DE QUIRINÓPOLIS</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203155</td>
+    <td>14/05/2026</td>
+    <td>JOÃO RIBEIRO DA SILVA NETO</td>
+    <td>JOÃO RIBEIRO DA SILVA NETO</td>
+    <td>NELSON FERNANDES DA SILVA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>202752</td>
+    <td>04/03/2026</td>
+    <td>ARTHUR MORAES BATISTA</td>
+    <td>EDILSON FURQUIM GUIMARÃES</td>
+    <td>CELSO RODRIGUES PARREIRA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203238</td>
+    <td>27/10/2025</td>
+    <td>SÉRGIO PEREIRA DA SILVA</td>
+    <td>SÉRGIO PEREIRA DA SILVA</td>
+    <td>ALESSANDRO VILELA DE CARVALHO</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203284</td>
+    <td>17/06/2026</td>
+    <td>ROSÂNGELA DO NASCIMENTO COSTA</td>
+    <td>ROSÂNGELA DO NASCIMENTO COSTA</td>
+    <td>PATRÍCIA SILVIA MARTINS DE OLIVEIRA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203377</td>
+    <td>23/06/2026</td>
+    <td>BANCO INTER S/A</td>
+    <td>ISAÍAS ALVES DE QUEIROZ</td>
+    <td>HUESLEY DIVINO BORGES DE SOUZA</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203493</td>
+    <td>26/06/2026</td>
+    <td>DELMI CABRAL DE FREITAS</td>
+    <td>DELMI CABRAL DE FREITAS</td>
+    <td>LEIDIMAR CABRAL DE FREITAS SANTOS</td>
+</tr>
+
+<tr>
+    <td><span class="tag azul">1º Ofício</span></td>
+    <td>203502</td>
+    <td>26/06/2026</td>
+    <td>ANÁLIA SILVA DA COSTA</td>
+    <td>ANÁLIA SILVA DA COSTA</td>
+    <td>IZONILTON ARANTES DOS SANTOS</td>
+</tr>
+<!-- ===========================
+2º OFÍCIO
+=========================== -->
+
+<tr>
+    <td><span class="tag verde">2º Ofício</span></td>
+    <td>203073</td>
+    <td>03/06/2026</td>
+    <td>EURÍPEDES ROBERTO DAMACENO</td>
+    <td>EURÍPEDES ROBERTO DAMACENO</td>
+    <td>SEBASTIÃO CARDOSO DA SILVA</td>
+</tr>
+
+<tr>
+    <td><span class="tag verde">2º Ofício</span></td>
+    <td>203135</td>
+    <td>10/03/2022</td>
+    <td>CARLOS CAIADO FLEURY FREITAS</td>
+    <td>RAIMUNDO AGOSTINHO</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag verde">2º Ofício</span></td>
+    <td>203191</td>
+    <td>19/11/2024</td>
+    <td>MARCOS DIVINO FERREIRA SANTOS</td>
+    <td>DÉBORAH MARIA DE ARAÚJO</td>
+    <td>JORGE LOPES DE ARAÚJO</td>
+</tr>
+
+<tr>
+    <td><span class="tag verde">2º Ofício</span></td>
+    <td>203226</td>
+    <td>18/06/2025</td>
+    <td>ARTHUR MORAES BATISTA</td>
+    <td>MARIA LUSANGELA ROSA VIEIRA</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag verde">2º Ofício</span></td>
+    <td>203280</td>
+    <td>16/12/2024</td>
+    <td>ALINE DUTRA NEVES</td>
+    <td>ADEMAR BALTAZAR DE ANDRADE</td>
+    <td>APARECIDA DE JESUS MAGALHÃES</td>
+</tr>
+
+<!-- ===========================
+3º OFÍCIO
+=========================== -->
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>202978</td>
+    <td>19/05/2026</td>
+    <td>MAYKON ANTÔNIO DE REZENDE</td>
+    <td>ADEMIR LUIZ PIMENTA</td>
+    <td>SEBASTIANA DE MELO PIMENTA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>202983</td>
+    <td>28/05/2026</td>
+    <td>GYOVANNA PEREIRA HARINGL DA COSTA</td>
+    <td>JOÃO BOSCO BATISTA DA COSTA</td>
+    <td>ALEXMAR EZEQUIEL DA COSTA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>202996</td>
+    <td>04/05/2026</td>
+    <td>JOÃO ALBERTO XAVIER JAIME</td>
+    <td>JOÃO ALBERTO XAVIER JAIME</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203039</td>
+    <td>29/08/2024</td>
+    <td>ARTHUR MORAES BATISTA</td>
+    <td>ESPÓLIO DE ANA ARAÚJO PEREIRA</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203071</td>
+    <td>29/05/2026</td>
+    <td>JOÃO MARTINS VIEIRA</td>
+    <td>FERNANDO ALVES VALE</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203076</td>
+    <td>05/06/2026</td>
+    <td>LUIZ DIVINO GERALDINO</td>
+    <td>APARECIDO ALVES FERREIRA</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203069</td>
+    <td>14/11/2024</td>
+    <td>ALAN RIBEIRO SILVA</td>
+    <td>JOSÉ CARLOS DE CARVALHO</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203132</td>
+    <td>22/03/2023</td>
+    <td>CARLOS ROBERTO RIBEIRO SOARES</td>
+    <td>ÉLCIO GUIMARÃES DA SILVEIRA</td>
+    <td>ÉLCIO GUIMARÃES DA SILVEIRA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203169</td>
+    <td>08/12/2025</td>
+    <td>ARTHUR MORAES BATISTA</td>
+    <td>NILDA MARTHA DE RESENDE</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203176</td>
+    <td>21/05/2026</td>
+    <td>AILTON BATISTA DE SOUZA</td>
+    <td>VELU FIRMINO VASCONCELOS</td>
+    <td>-</td>
+</tr>
+<!-- ===========================
+3º OFÍCIO (continuação)
+=========================== -->
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203182</td>
+    <td>29/05/2026</td>
+    <td>ROGÉRIO VIEIRA DA SILVA</td>
+    <td>KÁTIA VIEIRA CAVALCANTE SILVA</td>
+    <td>JOSÉ LUIZ ROSA DE MORAES</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203207</td>
+    <td>12/11/2024</td>
+    <td>NÚBIA DIAS FERREIRA</td>
+    <td>NÚBIA DIAS FERREIRA</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203247</td>
+    <td>30/03/2026</td>
+    <td>KEILA CRISTINA GARCIA</td>
+    <td>MATHEUS HENRIQUE BARCAROLLO QUIRINO</td>
+    <td>KEILA CRISTINA GARCIA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203262</td>
+    <td>30/12/2024</td>
+    <td>CLEIDE FERNANDES SEVERINO RODRIGUES</td>
+    <td>CLEIDE FERNANDES SEVERINO RODRIGUES</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203290</td>
+    <td>03/06/2026</td>
+    <td>CLEIBER BORGES LIMA JUNIOR</td>
+    <td>BRUNO MARTINS NOGUEIRA</td>
+    <td>HOZANA DE FÁTIMA MARTINS NOGUEIRA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203353</td>
+    <td>04/05/2026</td>
+    <td>RENATO FRANCISCO ALVES FERREIRA</td>
+    <td>VALDIVINO FERREIRA DE ANDRADE</td>
+    <td>EVA SALETE RAMOS</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203310</td>
+    <td>11/08/2025</td>
+    <td>OSVALDO FERREIRA DE SOUZA</td>
+    <td>OSVALDO FERREIRA DE SOUZA</td>
+    <td>ANTÔNIA PEREIRA DE SOUZA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203355</td>
+    <td>23/01/2024</td>
+    <td>RENATO FRANCISCO ALVES FERREIRA</td>
+    <td>OSCAR FERNANDES DE LIMA</td>
+    <td>AUGUSTA JACINTA DE LIMA</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203356</td>
+    <td>07/10/2025</td>
+    <td>RENATO FRANCISCO ALVES FERREIRA</td>
+    <td>ONEZIO PEREIRA FREITAS</td>
+    <td>OLAVO SILVEIRA FREITAS</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203347</td>
+    <td>22/06/2026</td>
+    <td>DIVINO NUNES DA SILVA</td>
+    <td>ALCIR VIEIRA FURQUIM</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203447</td>
+    <td>11/06/2026</td>
+    <td>ELZA MARIA DE FREITAS TORNICH</td>
+    <td>ALCIR DE FREITAS</td>
+    <td>ELZA MARIA DE FREITAS TORNICH</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203449</td>
+    <td>02/06/2026</td>
+    <td>LUIZ FELIPE BARROS BARBOSA</td>
+    <td>ANDRÉ LUIZ BORGES PEREIRA</td>
+    <td>MUNICÍPIO DE QUIRINÓPOLIS</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203488</td>
+    <td>15/09/2020</td>
+    <td>SIMONE RODRIGUES CABRAL</td>
+    <td>SIMONE RODRIGUES CABRAL</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag vermelho">3º Ofício</span></td>
+    <td>203511</td>
+    <td>19/06/2026</td>
+    <td>JOÃO FLÁVIO DE ALMEIDA COUTO</td>
+    <td>ISMAEL FONSECA MENDES</td>
+    <td>-</td>
+</tr>
+
+<!-- ===========================
+DIVERSOS
+=========================== -->
+
+<tr>
+    <td><span class="tag amarelo">Diversos</span></td>
+    <td>203058</td>
+    <td>16/01/2025</td>
+    <td>LIVIA CAROLINA BANDEIRA MARTINS ARAÚJO</td>
+    <td>-</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag amarelo">Diversos</span></td>
+    <td>203114</td>
+    <td>09/06/2026</td>
+    <td>MARCOS VINÍCIUS PEREIRA</td>
+    <td>-</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag amarelo">Diversos</span></td>
+    <td>203286</td>
+    <td>17/06/2026</td>
+    <td>CARLOS HENRIQUE DA SILVA</td>
+    <td>-</td>
+    <td>-</td>
+</tr>
+
+<tr>
+    <td><span class="tag amarelo">Diversos</span></td>
+    <td>203476</td>
+    <td>25/06/2026</td>
+    <td>MARIA APARECIDA DE SOUZA</td>
+    <td>-</td>
+    <td>-</td>
+</tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
